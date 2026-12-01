@@ -1,0 +1,25 @@
+# Official course dataset & manifest (never commit)
+mp3_sql/
+PACKAGE_MANIFEST.json
+NOTICE
+
+# Base model & binary LoRA weights (distribute adapter ZIP via GitHub Release)
+models/
+adapter/
+dist/
+*.safetensors
+*.bin
+*.pt
+
+# Python & OS caches
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+
+# LaTeX build artifacts
+report/*.aux
+report/*.log
+report/*.out
+report/*.toc

@@ -1,0 +1,16 @@
+{
+  "version": "v2",
+  "source_split": "train",
+  "num_train_tasks": 480,
+  "train_bank_sha256": "562d6d54cbfac83829cf528a3b8ca5f101994c9fe5b1a502519beba328900f65",
+  "train_memory_sha256": "25dced1001defe1d96b87e67eb007a106a3b96ac57d0bd76988a0ee63ee563d2",
+  "total_examples": 4245,
+  "counts_by_mode": {
+    "SYNTH": 1440,
+    "REPAIR": 607,
+    "REPAIR_IDENTITY": 367,
+    "REPAIR_SYNTHETIC": 401,
+    "JUDGE": 1430
+  },
+  "dataset_sha256": "fc99fbe00371321f17b784b8507ce74d92bc049ccd36d6260ca2d9892b13b720"
+}
